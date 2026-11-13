@@ -5,6 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres
 to [Semantic Versioning](http://semver.org/).
 
+## Unreleased
+- fixed registration page not opening when closed before and re-opening within the 60s
+
 ## 3.1.0
 - align pipeline names & references
 - requires `@shopgate/shopware6-cart` v3.1.0 or higher
