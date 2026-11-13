@@ -2,6 +2,11 @@
 
 beforeEach(() => {
   jest.resetModules()
+  jest.useFakeTimers({ now: new Date('2026-11-12T10:00:00.000Z') })
+})
+
+afterEach(() => {
+  jest.useRealTimers()
 })
 
 const dataProvider = [
@@ -52,7 +57,8 @@ describe.each(dataProvider)('Register URL Check', ({ endpoint, registrationPath,
     }
     const getRegistrationUrl = require('../getRegistrationUrl')
 
-    const result = await getRegistrationUrl(context, { token: 'someToken', expiration: 1317996123 })
-    expect(result).toEqual({ expires: '2011-10-07T14:02:03.000Z', url })
+    // the URL must not be reused, its login token works only once
+    const result = await getRegistrationUrl(context, { token: 'someToken', expiration: 1794477660 })
+    expect(result).toEqual({ expires: '2026-11-12T10:00:00.000Z', url })
   })
 })
