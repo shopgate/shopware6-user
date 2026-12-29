@@ -6,7 +6,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 to [Semantic Versioning](http://semver.org/).
 
 ## Unreleased
-### 4.0.1 - 2026-11-16
+## 4.0.1 - 2026-11-16
 - fixed registration page not opening when closed before and re-opening within the 60s
 
 ## 4.0.0 - 2026-10-22
